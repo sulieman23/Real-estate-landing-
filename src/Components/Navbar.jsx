@@ -75,7 +75,7 @@ export default function Navbar() {
 
         {/* Menu Icon */}
         <img
-          onClick={() => setShowMobilemenu(true)}
+          onClick={() => setShowMobilemenu((prev) => !prev)}
           src={assets.menu_icon}
           className="md:hidden w-7 cursor-pointer relative z-50"
           alt=""
@@ -84,7 +84,7 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       <div
-        className={`md:hidden fixed top-0 right-0 bottom-0 w-full bg-white z-40 transition-all ${
+        className={`md:hidden fixed top-0 right-0 bottom-0 w-full bg-white z-[60] transition-all ${
           showMobilemenu ? "opacity-100" : "opacity-0 pointer-events-none"
         }`}
       >
